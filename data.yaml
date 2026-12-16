@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Lab Goggles', 'gloves', 'lab coat']
+
+roboflow:
+  workspace: azhars-workspace-nfblc
+  project: ppe-chemistry-lab-0dsdw
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/azhars-workspace-nfblc/ppe-chemistry-lab-0dsdw/1
